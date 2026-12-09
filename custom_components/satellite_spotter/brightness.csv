@@ -1,5 +1,5 @@
 # How bright each satellite is: standard magnitude, at 1000 km and half lit by the Sun.
-# Built on 2026-12-02 by scripts/make_brightness_table.py. Do not edit: add to
+# Built on 2026-12-09 by scripts/make_brightness_table.py. Do not edit: add to
 # scripts/brightness_overrides.csv and rebuild.
 #
 # Sources, in the "source" column:
@@ -338,6 +338,7 @@ norad_id,magnitude,source,name
 37777,3.63,mmt,ARIANE 5 R/B
 37811,3.70,mmt,ARIANE 5 R/B
 37818,4.43,mmt,TACSAT 4
+37849,4.95,mmt,SUOMI NPP
 37875,5.25,mmt,YAOGAN-12
 38039,4.85,mmt,CZ-4B R/B
 38050,3.42,mmt,CZ-3A R/B
@@ -724,7 +725,6 @@ norad_id,magnitude,source,name
 100241,3.76,score,SPACEMOBILE-012
 100271,3.53,mmt,H3 R/B
 100365,3.59,mmt,CZ-12 R/B
-100370,5.35,mmt,HONGHU-03
 100531,2.91,mmt,ARIANE 6 R/B
 100608,3.61,mmt,GSLV R/B
 100651,5.04,mmt,OBJECT A
@@ -746,5 +746,5 @@ norad_id,magnitude,source,name
 101329,3.20,mmt,CZ-12 R/B
 101415,4.11,family,SHIJIAN-24 (SJ-24)
 101425,3.16,family,CZ-8A R/B
-101519,6.70,family,ELECTRON R/B
 101521,4.47,family,CZ-6A R/B
+101554,5.78,family,LIJIAN-1 R/B
