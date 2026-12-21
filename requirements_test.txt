@@ -1,7 +1,7 @@
 # The tests' tools, pinned to the newest Home Assistant tested (2026.10.1).
 # CI also runs the tests on the oldest supported one: requirements_test_oldest.txt.
 pytest-homeassistant-custom-component==0.13.375
-home-assistant-frontend==20261125.6
+home-assistant-frontend==20261125.7
 # As Home Assistant 2026.10.4 pins it (homeassistant/package_constraints.txt): the tools above ask only for
 # 4.0 or newer, and patch a function that 10.0 removed. Move it along with the Home Assistant tested.
 habluetooth==7.1.2
