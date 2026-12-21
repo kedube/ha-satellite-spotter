@@ -11,5 +11,8 @@ updates:
     directory: /
     exclude-paths:
       - requirements_test_oldest.txt
+    ignore:
+      # Has to be the one the tested Home Assistant pins: see requirements_test.txt.
+      - dependency-name: habluetooth
     schedule:
       interval: weekly

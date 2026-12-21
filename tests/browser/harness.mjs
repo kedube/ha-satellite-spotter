@@ -621,8 +621,9 @@ window.__stage = {
     const offered = street._els.next.textContent;
     street._els.next.click();
     await until(() => street.pass?.id === coming.id);
-    await wait(100);
-    return { live, offered, offeredAt, now: street.pass?.id === coming.id, selected: view._selectedId === coming.id, hiddenAgain: street._els.next.hidden, mode: street.clock.mode };
+    // The street view renews its words a few times a second, so the offer goes a moment later.
+    const hiddenAgain = await until(() => street._els.next.hidden);
+    return { live, offered, offeredAt, now: street.pass?.id === coming.id, selected: view._selectedId === coming.id, hiddenAgain, mode: street.clock.mode };
   },
   /** The street view open on a pass that a new search moves: page and street view go on together. */
   async movedInStreet() {
@@ -659,7 +660,8 @@ window.__stage = {
   async pickPastItsPass() {
     const view = shownView();
     const nowS = Math.floor(Date.now() / 1000);
-    const over = pass(nowS - 300 - 59, "Over", "good");
+    // Five seconds are left of the minute, for a slow machine to search and select in.
+    const over = pass(nowS - 300 - 55, "Over", "good");
     const next = pass(nowS + 3600, "Next", "good", [48274]);
     await newSearch([over, next]);
     await view._select(over.id);
